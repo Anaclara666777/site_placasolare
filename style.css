@@ -1,0 +1,14 @@
+body{
+    background-color: #ffeeca;
+    color: black;
+    text-align: center;
+    padding: 8px;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+img{
+border-radius: 40px;
+height: 250px;
+}
